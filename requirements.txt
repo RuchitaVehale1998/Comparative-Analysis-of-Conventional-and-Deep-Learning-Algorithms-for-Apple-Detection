@@ -1,0 +1,12 @@
+# Core deep-learning detector
+ultralytics==8.0.134
+
+# Image processing / traditional pipeline
+opencv-python>=4.8
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.21
+matplotlib>=3.7
+
+# Dataset download (only needed to retrain — see yolo/train_yolov8.ipynb)
+roboflow>=1.1

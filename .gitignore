@@ -1,0 +1,30 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Run outputs
+outputs/
+runs/
+*.log
+
+# Datasets (download from Roboflow — see README)
+datasets/
+data/
+*.zip
+
+# Large model weights other than the tracked best.pt
+# (best.pt is committed via Git LFS — see .gitattributes)
+last.pt
+yolov8n.pt
